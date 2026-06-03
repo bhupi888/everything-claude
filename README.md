@@ -2,7 +2,7 @@
 
 A personal workspace for experimenting with Claude Code.
 
-## Getting Staretd
+## Getting Started
 
 Clone this repo and open the folder in your terminal:
 
